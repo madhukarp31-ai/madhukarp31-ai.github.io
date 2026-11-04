@@ -7,18 +7,20 @@
 <meta name="description" content="Senior Cloud & MLOps Architect with 20+ years experience. Insights on Azure, MLOps pipelines, Zero Trust, and FinOps.">
 <meta name="theme-color" content="#07080a">
 <link rel="canonical" href="https://madhukarp31-ai.github.io/">
-<link rel="icon" type="image/png" href="assets/riverfall-ai-logo.png">
-<link rel="apple-touch-icon" href="assets/riverfall-ai-logo.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <!-- Social share previews (LinkedIn / X / WhatsApp) -->
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://madhukarp31-ai.github.io/">
 <meta property="og:title" content="Madhukar Prasad — Cloud Architecture & MLOps">
 <meta property="og:description" content="Azure & AWS architecture, MLOps, Zero Trust and FinOps — 20+ years of hands-on enterprise delivery.">
-<meta property="og:image" content="https://madhukarp31-ai.github.io/assets/riverfall-ai-logo.png">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://madhukarp31-ai.github.io/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Madhukar Prasad — Cloud Architecture & MLOps">
 <meta name="twitter:description" content="Azure & AWS architecture, MLOps, Zero Trust and FinOps — 20+ years of hands-on enterprise delivery.">
-<meta name="twitter:image" content="https://madhukarp31-ai.github.io/assets/riverfall-ai-logo.png">
+<meta name="twitter:image" content="https://madhukarp31-ai.github.io/assets/og-image.png">
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
@@ -94,6 +96,13 @@ nav{position:sticky;top:0;z-index:200;background:rgba(7,8,10,0.92);backdrop-filt
 .see-all:hover{opacity:0.7}
 .articles-layout{display:grid;grid-template-columns:1.6fr 1fr;gap:1px;background:var(--border);border:1px solid var(--border)}
 .article-hero{background:var(--bg);padding:3rem;display:flex;flex-direction:column;justify-content:flex-end;min-height:420px;position:relative;overflow:hidden}
+.article-hero-diagram{position:relative;display:block;width:100%;max-width:600px;height:auto;margin:auto 0;padding-bottom:2rem;opacity:.9}
+.article-hero .article-cat{align-self:flex-start}
+.article-hero-diagram .d-box{fill:var(--bg3);stroke:var(--border2)}
+.article-hero-diagram .d-hi{stroke:var(--accent)}
+.article-hero-diagram .d-txt{fill:var(--text2)}
+.article-hero-diagram .d-line{fill:none;stroke:var(--accent);stroke-width:1.5;opacity:.7}
+.article-hero-diagram .d-cap{fill:var(--text3);font-size:10px;letter-spacing:.08em;text-transform:uppercase}
 .article-hero-bg{position:absolute;inset:0;background:linear-gradient(135deg,rgba(37,99,235,0.08) 0%,transparent 60%);pointer-events:none}
 .article-cat{display:inline-block;font-size:0.65rem;letter-spacing:0.14em;text-transform:uppercase;color:#fff;background:var(--accent);padding:0.3rem 0.75rem;border-radius:2px;margin-bottom:1rem;font-weight:600}
 .article-hero-title{font-family:var(--serif);font-size:1.75rem;line-height:1.2;letter-spacing:-0.02em;color:var(--text);margin-bottom:1rem;cursor:pointer;text-decoration:none;display:block}
@@ -381,21 +390,32 @@ button.nav-cta{line-height:1.6;text-transform:uppercase}
   <div class="articles-layout">
     <div class="article-hero">
       <div class="article-hero-bg"></div>
+      <svg class="article-hero-diagram" viewBox="0 0 520 150" aria-hidden="true">
+        <g font-family="Sora, sans-serif" font-size="11" text-anchor="middle">
+          <rect x="4" y="20" width="96" height="40" rx="8" class="d-box"/><text x="52" y="44" class="d-txt">Invoices</text>
+          <rect x="140" y="0" width="120" height="40" rx="8" class="d-box d-hi"/><text x="200" y="24" class="d-txt">OCR pipeline</text>
+          <rect x="140" y="50" width="120" height="40" rx="8" class="d-box d-hi"/><text x="200" y="74" class="d-txt">Doc Intelligence</text>
+          <rect x="300" y="20" width="96" height="40" rx="8" class="d-box"/><text x="348" y="44" class="d-txt">FastAPI</text>
+          <rect x="420" y="20" width="96" height="40" rx="8" class="d-box"/><text x="468" y="44" class="d-txt">Validated JSON</text>
+          <path d="M100 40 H120 V20 H140 M120 40 V70 H140 M260 20 H280 V40 H300 M260 70 H280 V40 M396 40 H420" class="d-line"/>
+          <text x="260" y="130" class="d-cap">two extraction paths · one validation layer</text>
+        </g>
+      </svg>
       <span class="article-cat">GenAI</span>
       <a href="https://www.linkedin.com/pulse/building-dual-pipeline-ai-invoice-extraction-system-prasad-maddy--t62hc/" target="_blank" class="article-hero-title">Building a dual-pipeline AI invoice extraction system</a>
       <p class="article-hero-excerpt">Designed and developed an AI-driven invoice processing system to automate extraction of structured data from unstructured documents — using OCR and Azure AI Document Intelligence, with a scalable Python/FastAPI layer for parsing, validation, and error-handling.</p>
       <div class="article-meta">Madhukar Prasad &nbsp;&middot;&nbsp; LinkedIn &nbsp;&middot;&nbsp; Feb 2026</div>
     </div>
     <div class="article-stack">
+      <a href="https://medium.com/@madhukarp31/building-end-to-end-mlops-on-azure-ml-with-azure-devops-df6da0075836" target="_blank" class="article-mini">
+        <span class="mini-cat">MLOps &middot; Azure</span>
+        <p class="mini-title">Building end-to-end MLOps on Azure ML with Azure DevOps</p>
+        <span class="mini-meta">6 min &middot; Nov 2026</span>
+      </a>
       <a href="https://medium.com/@madhukarp31/push-train-approve-deploy-hardening-an-end-to-end-mlops-pipeline-on-aws-sagemaker-41b12c9412f6" target="_blank" class="article-mini">
         <span class="mini-cat">MLOps &middot; AWS</span>
         <p class="mini-title">Push → Train → Approve → Deploy: hardening an end-to-end MLOps pipeline on AWS SageMaker</p>
         <span class="mini-meta">5 min &middot; Oct 2026</span>
-      </a>
-      <a href="https://medium.com/@madhukarp31/building-end-to-end-mlops-on-azure-ml-with-azure-devops-df6da0075836" target="_blank" class="article-mini">
-        <span class="mini-cat">MLOps &middot; Azure</span>
-        <p class="mini-title">Building end-to-end MLOps on Azure ML with Azure DevOps</p>
-        <span class="mini-meta">Medium &middot; 2026</span>
       </a>
       <a href="https://medium.com/@madhukarp31/my-dp-100-capstone-journey-building-and-registering-a-machine-learning-model-on-azure-ml-4e93ee7c326d" target="_blank" class="article-mini">
         <span class="mini-cat">Azure ML</span>
@@ -546,7 +566,7 @@ button.nav-cta{line-height:1.6;text-transform:uppercase}
       <div class="cred-ico">📜</div>
       <div>
         <div class="cred-label">Certifications</div>
-        <div class="cred-value"><div class="chips"><span class="chip az">Azure Solutions Architect Expert · Dec 2026</span><span class="chip az">Azure AI Engineer Associate</span><span class="chip az">Azure Data Scientist Associate · Aug 2027</span><span class="chip az">Azure Security Engineer Associate · Dec 2026</span><span class="chip az">Azure Network Engineer Associate</span><span class="chip az">Azure Administrator Associate · Feb 2027</span><span class="chip az">DevOps Engineer Expert · Feb 2027</span><span class="chip aws">AWS Solutions Architect – Associate · Jul 2028</span><span class="chip aws">AWS AI Practitioner · Oct 2028</span><span class="chip oth">HashiCorp Terraform Associate 003 · Mar 2027</span><span class="chip oth">FinOps Certified Practitioner</span><span class="chip oth">Snowflake Hands-On Essentials: Data Warehousing · earned Jan 2025</span></div><div class="chips-note">Dates show credential validity (expiry) unless marked “earned”.</div></div>
+        <div class="cred-value"><div class="chips"><span class="chip az">Azure Solutions Architect Expert · Dec 2027</span><span class="chip az">Azure AI Apps &amp; Agents Developer Associate (AI-103) · earned Oct 2026</span><span class="chip az">Machine Learning Operations Engineer Associate (AI-300) · earned Nov 2026</span><span class="chip az">Azure Network Engineer Associate</span><span class="chip az">Azure Administrator Associate · Feb 2027</span><span class="chip az">DevOps Engineer Expert · Feb 2027</span><span class="chip aws">AWS Solutions Architect – Associate · Jul 2028</span><span class="chip aws">AWS AI Practitioner · Oct 2028</span><span class="chip oth">HashiCorp Terraform Associate 003 · Mar 2027</span><span class="chip oth">FinOps Foundation: Introduction to FinOps · completed Jul 2025</span><span class="chip oth">Snowflake Hands-On Essentials: Data Warehousing · earned Jan 2025</span></div><div class="chips-note">Dates show credential validity (expiry) unless marked “earned” or “completed”.</div></div>
       </div>
     </div>
     <div class="cred-row">
@@ -560,7 +580,7 @@ button.nav-cta{line-height:1.6;text-transform:uppercase}
       <div class="cred-ico" style="padding:0;overflow:hidden"><img src="assets/riverfall-ai-logo.png" alt="Riverfall AI logo" style="width:100%;height:100%;object-fit:cover"></div>
       <div>
         <div class="cred-label">Consulting Practice</div>
-        <div class="cred-value">Founder, <strong>Riverfall AI</strong> — independent cloud &amp; AI consulting (Aug 2023 – Present), delivering cloud assessments and GenAI/ML infrastructure engagements for clients including a North American product care company and a multi-cloud (Azure &amp; GCP) ML platform startup.</div>
+        <div class="cred-value">Founder, <strong>Riverfall AI</strong> — independent cloud &amp; AI consulting (Aug 2024 – Present), delivering cloud assessments and GenAI/ML infrastructure engagements for clients including a North American product care company and a multi-cloud (Azure &amp; GCP) ML platform startup.</div>
       </div>
     </div>
     <div class="cred-row">
